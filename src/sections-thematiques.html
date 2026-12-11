@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>360 — Sections thématiques Santé et Technologies</title>
+  <meta name="description" content="Composants de sections thématiques réutilisables pour le média 360 : mises en page Santé et Technologies." />
+
+  <meta property="og:title" content="360 — Sections thématiques Santé et Technologies" />
+  <meta property="og:description" content="Composants de sections thématiques réutilisables pour le média 360 : mises en page Santé et Technologies." />
+  <meta property="og:image" content="images/og-360.webp" />
+
+  <link rel="icon" type="image/svg+xml" href="icons/favicon.svg" />
+  <link rel="stylesheet" href="scss/main.scss" />
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js" type="module"></script>
+</head>
+<body>
+  <main class="page-wrapper thematic-showcase">
+    <h1 class="sr-only">Sections thématiques du média 360</h1>
+
+    <include src="components/section-sante.html"></include>
+    <include src="components/section-technologies.html"></include>
+  </main>
+</body>
+</html>

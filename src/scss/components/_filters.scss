@@ -1,0 +1,180 @@
+.filter-pills-desktop,
+.format-bar-desktop,
+.pagination {
+  display: none;
+}
+
+.filter-category-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.1875rem;
+  padding: 0 1.3125rem;
+  background-color: $bg-card-light;
+  border: 0.0625rem solid $border-input-medium;
+  border-radius: $radius-pill-full;
+  color: $text-label-gray;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.filter-category-pill:hover {
+  border-color: $border-btn-dark;
+  color: $text-title-black;
+}
+
+.filter-category-pill.active {
+  background-color: $bg-btn-dark;
+  border-color: $border-btn-dark;
+  color: $text-btn-white;
+}
+
+.filter-format-bar {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+  width: 11.625rem;
+  height: 2.75rem;
+  padding: 0.1875rem;
+  background-color: $bg-page-white;
+  border: 0.0625rem solid $border-btn-dark;
+  border-radius: $radius-pill-full;
+}
+
+.format-indicator {
+  position: absolute;
+  top: 0.1875rem;
+  left: 0;
+  width: 2.25rem;
+  height: 2.25rem;
+  background-color: $bg-btn-dark;
+  border-radius: 50%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.format-btn {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: $text-title-black;
+  transition: color 0.2s ease;
+}
+
+.format-btn svg {
+  width: 1.125rem;
+  height: 1.125rem;
+}
+
+.format-btn.active {
+  color: $text-btn-white;
+}
+
+.filter-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 0.625rem;
+  background-color: rgba(23, 23, 23, 0.45);
+}
+
+.filter-overlay.open {
+  display: flex;
+}
+
+.filter-panel {
+  width: 100%;
+  max-width: 24.375rem;
+  max-height: 88vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: $gap-xl;
+  padding: 1rem 1.625rem 1.5rem;
+  background-color: $bg-card-light;
+  border: 0.0625rem solid $border-card-light;
+  border-radius: $radius-modal-lg;
+}
+
+.filter-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: $gap-lg;
+  border-bottom: 0.0625rem solid $border-section-line;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: $gap-md;
+}
+
+.filter-overlay-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $gap-sm;
+}
+
+.filter-actions {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $gap-md;
+  padding-top: $gap-lg;
+  border-top: 0.0625rem solid $border-section-line;
+}
+
+@media (min-width: $desktop) {
+  .filter-pills-desktop {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: $gap-md $gap-sm;
+    padding-bottom: 0.625rem;
+  }
+
+  .filter-category-pill {
+    padding: 0 0.9375rem;
+  }
+
+  .format-bar-desktop {
+    display: flex;
+    justify-content: center;
+    padding: 0.9375rem 0;
+  }
+
+  .pagination {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: $gap-xl;
+    padding-bottom: 0.9375rem;
+  }
+
+  .pagination-counter {
+    color: $text-label-gray;
+  }
+
+  .pagination-arrows {
+    display: flex;
+    gap: $gap-lg;
+  }
+
+  .filter-overlay {
+    display: none;
+  }
+}
+
+@media (min-width: 87.5rem) {
+  .filter-category-pill {
+    padding: 0 1.3125rem;
+  }
+}

@@ -1,0 +1,33 @@
+.site-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: $gap-lg;
+  padding: 1.25rem 0 1.5rem;
+  border-top: 0.0625rem solid $border-section-line;
+}
+
+.footer-faq {
+  color: $text-title-black;
+}
+
+.social-icons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.social-icons img {
+  height: 1.35rem;
+  width: auto;
+}
+
+@media (min-width: $desktop) {
+  .site-footer {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1.875rem 0;
+  }
+}
