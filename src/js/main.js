@@ -153,7 +153,7 @@ document.addEventListener('DOMContentLoaded', () => {
       buttons.forEach((btn) => btn.classList.toggle('active', btn === activeBtn));
       if (!indicator || !activeBtn || bar.offsetWidth === 0) return;
 
-      const targetX = activeBtn.offsetLeft + (activeBtn.offsetWidth - indicator.offsetWidth) / 2;
+      const targetX = activeBtn.offsetLeft;
 
       if (animate && typeof gsap !== 'undefined') {
         gsap.to(indicator, { x: targetX, duration: 0.3, ease: 'power2.out' });
@@ -265,7 +265,7 @@ function initAnimations() {
 
   if (document.body.classList.contains('page-home')) {
     const mm = gsap.matchMedia();
-    mm.add('(min-width: 75rem)', () => {
+    mm.add('(min-width: 78.125rem)', () => {
       const filters = document.querySelectorAll('.filter-pills-desktop .filter-category-pill, .format-bar-desktop .filter-format-bar');
       if (filters.length) {
         gsap.from(filters, {

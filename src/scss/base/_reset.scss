@@ -12,10 +12,10 @@ html {
 }
 
 body {
-  background-color: $bg-page-white;
+  background-color: var(--bg-page-white);
   // TODO: якщо потрібен ефект паперової текстури з Figma (Background Texture), додай фото на фон
-  color: $text-body-dark;
-  font-family: $font-main;
+  color: var(--text-body-dark);
+  font-family: var(--font-main);
   overflow-x: clip;
 }
 

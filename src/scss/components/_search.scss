@@ -1,15 +1,18 @@
 .search-box {
   display: flex;
   align-items: center;
-  gap: $gap-sm;
+  gap: var(--gap-sm);
   width: 100%;
   height: 2.25rem;
   padding: 0.5rem 0.9375rem;
-  background-color: $bg-card-light;
-  border: 0.0625rem solid $border-input-medium;
-  border-radius: $radius-pill-full;
-  color: $text-title-black;
-  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  background-color: var(--bg-card-light);
+  border: 0.0625rem solid var(--border-input-medium);
+  border-radius: var(--radius-pill-full);
+  color: var(--text-title-black);
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
 }
 
 .search-input {
@@ -20,7 +23,7 @@
 }
 
 .search-input::placeholder {
-  color: $text-caption-soft;
+  color: var(--text-caption-soft);
 }
 
 .search-clear,
@@ -31,7 +34,7 @@
   flex-shrink: 0;
   width: 1rem;
   height: 1rem;
-  color: $border-input-medium;
+  color: var(--border-input-medium);
   transition: color 0.2s ease;
 }
 
@@ -51,9 +54,9 @@
 
 .search-box:hover,
 .search-box:focus-within {
-  background-color: $bg-btn-dark;
-  border-color: $border-btn-dark;
-  color: $text-btn-white;
+  background-color: var(--bg-btn-dark);
+  border-color: var(--border-btn-dark);
+  color: var(--text-btn-white);
 }
 
 .search-box:hover .search-input::placeholder,
@@ -62,10 +65,10 @@
 .search-box:focus-within .search-clear,
 .search-box:hover .search-submit,
 .search-box:focus-within .search-submit {
-  color: $text-btn-white;
+  color: var(--text-btn-white);
 }
 
-@media (min-width: $desktop) {
+@media (min-width: 78.125rem) {
   .search-box {
     width: 12.75rem;
   }

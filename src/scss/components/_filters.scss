@@ -10,36 +10,39 @@
   justify-content: center;
   height: 2.1875rem;
   padding: 0 1.3125rem;
-  background-color: $bg-card-light;
-  border: 0.0625rem solid $border-input-medium;
-  border-radius: $radius-pill-full;
-  color: $text-label-gray;
+  background-color: var(--bg-card-light);
+  border: 0.0625rem solid var(--border-input-medium);
+  border-radius: var(--radius-pill-full);
+  color: var(--text-label-gray);
   white-space: nowrap;
-  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
 }
 
 .filter-category-pill:hover {
-  border-color: $border-btn-dark;
-  color: $text-title-black;
+  border-color: var(--border-btn-dark);
+  color: var(--text-title-black);
 }
 
 .filter-category-pill.active {
-  background-color: $bg-btn-dark;
-  border-color: $border-btn-dark;
-  color: $text-btn-white;
+  background-color: var(--bg-btn-dark);
+  border-color: var(--border-btn-dark);
+  color: var(--text-btn-white);
 }
 
 .filter-format-bar {
   position: relative;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  display: flex;
   align-items: center;
+  justify-content: space-between;
   width: 11.625rem;
   height: 2.75rem;
   padding: 0.1875rem;
-  background-color: $bg-page-white;
-  border: 0.0625rem solid $border-btn-dark;
-  border-radius: $radius-pill-full;
+  background-color: var(--bg-page-white);
+  border: 0.0625rem solid var(--border-btn-dark);
+  border-radius: var(--radius-pill-full);
 }
 
 .format-indicator {
@@ -48,7 +51,7 @@
   left: 0;
   width: 2.25rem;
   height: 2.25rem;
-  background-color: $bg-btn-dark;
+  background-color: var(--bg-btn-dark);
   border-radius: 50%;
   z-index: 1;
   pointer-events: none;
@@ -60,9 +63,10 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 100%;
-  height: 100%;
-  color: $text-title-black;
+  width: 2.25rem;
+  height: 2.25rem;
+  flex-shrink: 0;
+  color: var(--text-title-black);
   transition: color 0.2s ease;
 }
 
@@ -71,8 +75,12 @@
   height: 1.125rem;
 }
 
+.format-btn[data-format="video"] svg {
+  transform: translateX(0.09375rem);
+}
+
 .format-btn.active {
-  color: $text-btn-white;
+  color: var(--text-btn-white);
 }
 
 .filter-overlay {
@@ -97,47 +105,47 @@
   overflow-y: auto;
   display: flex;
   flex-direction: column;
-  gap: $gap-xl;
+  gap: var(--gap-xl);
   padding: 1rem 1.625rem 1.5rem;
-  background-color: $bg-card-light;
-  border: 0.0625rem solid $border-card-light;
-  border-radius: $radius-modal-lg;
+  background-color: var(--bg-card-light);
+  border: 0.0625rem solid var(--border-card-light);
+  border-radius: var(--radius-modal-lg);
 }
 
 .filter-panel-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-bottom: $gap-lg;
-  border-bottom: 0.0625rem solid $border-section-line;
+  padding-bottom: var(--gap-lg);
+  border-bottom: 0.0625rem solid var(--border-section-line);
 }
 
 .filter-group {
   display: flex;
   flex-direction: column;
-  gap: $gap-md;
+  gap: var(--gap-md);
 }
 
 .filter-overlay-pills {
   display: flex;
   flex-wrap: wrap;
-  gap: $gap-sm;
+  gap: var(--gap-sm);
 }
 
 .filter-actions {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: $gap-md;
-  padding-top: $gap-lg;
-  border-top: 0.0625rem solid $border-section-line;
+  gap: var(--gap-md);
+  padding-top: var(--gap-lg);
+  border-top: 0.0625rem solid var(--border-section-line);
 }
 
-@media (min-width: $desktop) {
+@media (min-width: 78.125rem) {
   .filter-pills-desktop {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
-    gap: $gap-md $gap-sm;
+    gap: var(--gap-md) var(--gap-sm);
     padding-bottom: 0.625rem;
   }
 
@@ -155,17 +163,17 @@
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    gap: $gap-xl;
+    gap: var(--gap-xl);
     padding-bottom: 0.9375rem;
   }
 
   .pagination-counter {
-    color: $text-label-gray;
+    color: var(--text-label-gray);
   }
 
   .pagination-arrows {
     display: flex;
-    gap: $gap-lg;
+    gap: var(--gap-lg);
   }
 
   .filter-overlay {

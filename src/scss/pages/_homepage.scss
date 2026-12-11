@@ -4,14 +4,14 @@
 }
 
 .section-discover {
-  border-top: 0.0625rem solid $border-section-line;
+  border-top: 0.0625rem solid var(--border-section-line);
 }
 
 .section-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: $gap-lg;
+  margin-bottom: var(--gap-lg);
 }
 
 .featured-grid,
@@ -19,7 +19,7 @@
 .discover-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: $gap-lg;
+  gap: var(--gap-lg);
   align-items: start;
 }
 
@@ -27,23 +27,23 @@
   display: none;
   padding: 2rem 1rem;
   text-align: center;
-  color: $text-label-gray;
-  background-color: $bg-sidebar-soft;
-  border-radius: $radius-card-md;
+  color: var(--text-label-gray);
+  background-color: var(--bg-sidebar-soft);
+  border-radius: var(--radius-card-md);
 }
 
 .discover-empty.visible {
   display: block;
 }
 
-@media (min-width: $tablet) {
+@media (min-width: 36.125rem) {
   .secondary-cards,
   .discover-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-@media (min-width: $desktop) {
+@media (min-width: 78.125rem) {
   .home-section {
     padding: 3.375rem 0 3.125rem;
     scroll-margin-top: 8rem;

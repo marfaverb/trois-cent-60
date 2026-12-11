@@ -25,63 +25,63 @@
   font-size: 1.75rem;
   font-weight: 600;
   line-height: 1.15;
-  color: $text-body-dark;
+  color: var(--text-body-dark);
 }
 
 .h2-article-medium {
   font-size: 1.3125rem;
   font-weight: 500;
   line-height: 1.3;
-  color: $text-body-dark;
+  color: var(--text-body-dark);
 }
 
 .h2-section-bold {
   font-size: 1.375rem;
   font-weight: 600;
   line-height: 1.3;
-  color: $text-body-dark;
+  color: var(--text-body-dark);
 }
 
 .h3-card-medium {
   font-size: 1.25rem;
   font-weight: 500;
   line-height: 1.25;
-  color: $text-title-black;
+  color: var(--text-title-black);
 }
 
 .h3-card-big {
   font-size: 1.4375rem;
   font-weight: 500;
   line-height: 1.3;
-  color: $text-body-dark;
+  color: var(--text-body-dark);
 }
 
 .h4-card-small {
   font-size: 1.125rem;
   font-weight: 500;
   line-height: 1.3;
-  color: $text-body-dark;
+  color: var(--text-body-dark);
 }
 
 .text-chapo-big {
   font-size: 1.25rem;
   font-weight: 400;
   line-height: 1.45;
-  color: $text-label-gray;
+  color: var(--text-label-gray);
 }
 
 .text-article-regular {
   font-size: 1rem;
   font-weight: 400;
   line-height: 1.5;
-  color: $text-body-dark;
+  color: var(--text-body-dark);
 }
 
 .text-card-small {
   font-size: 0.875rem;
   font-weight: 400;
   line-height: 1.45;
-  color: $text-title-black;
+  color: var(--text-title-black);
 }
 
 .badge-card-upper {
@@ -89,7 +89,7 @@
   font-weight: 500;
   line-height: 1.4;
   text-transform: uppercase;
-  color: $text-label-gray;
+  color: var(--text-label-gray);
 }
 
 .label-card-upper {
@@ -97,21 +97,21 @@
   font-weight: 500;
   line-height: 1.4;
   text-transform: uppercase;
-  color: $text-label-gray;
+  color: var(--text-label-gray);
 }
 
 .meta-author-regular {
   font-size: 0.8125rem;
   font-weight: 400;
   line-height: 1.4;
-  color: $text-meta-light;
+  color: var(--text-meta-light);
 }
 
 .meta-author-small {
   font-size: 0.8125rem;
   font-weight: 400;
   line-height: 1.4;
-  color: $text-meta-light;
+  color: var(--text-meta-light);
 }
 
 .btn-label-medium {
@@ -142,10 +142,10 @@
   font-size: 0.8125rem;
   font-weight: 400;
   line-height: 1.4;
-  color: $text-meta-light;
+  color: var(--text-meta-light);
 }
 
-@media (min-width: $desktop) {
+@media (min-width: 78.125rem) {
   .page-wrapper {
     padding: 0 3.5rem;
   }

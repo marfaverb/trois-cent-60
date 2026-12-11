@@ -1,10 +1,10 @@
 .card-author {
   display: flex;
   flex-direction: column;
-  gap: $gap-md;
+  gap: var(--gap-md);
   padding: 1rem;
-  background-color: $bg-sidebar-soft;
-  border-radius: $radius-card-md;
+  background-color: var(--bg-sidebar-soft);
+  border-radius: var(--radius-card-md);
 }
 
 .author-identity {
@@ -17,21 +17,21 @@
   width: 3.5rem;
   height: 3.5rem;
   object-fit: cover;
-  background-color: $bg-media-gray;
-  border-radius: $radius-img-sm;
+  background-color: var(--bg-media-gray);
+  border-radius: var(--radius-img-sm);
 }
 
 .author-tags {
-  color: $text-caption-soft;
+  color: var(--text-caption-soft);
 }
 
 .author-footer {
-  padding-top: $gap-md;
-  border-top: 0.0625rem solid $border-card-light;
+  padding-top: var(--gap-md);
+  border-top: 0.0625rem solid var(--border-card-light);
 }
 
 .author-link {
-  color: $text-body-dark;
+  color: var(--text-body-dark);
   cursor: default;
 }
 
@@ -50,7 +50,7 @@
   width: 2.75rem;
   height: 2.75rem;
   object-fit: cover;
-  background-color: $bg-media-gray;
+  background-color: var(--bg-media-gray);
   flex-shrink: 0;
 }
 
@@ -58,17 +58,17 @@
   font-size: 0.875rem;
   font-weight: 500;
   line-height: 1.4;
-  color: $text-body-dark;
+  color: var(--text-body-dark);
 }
 
 .card-author-mini-white {
-  background-color: $bg-page-white;
-  border-radius: $radius-card-md;
+  background-color: var(--bg-page-white);
+  border-radius: var(--radius-card-md);
   padding-right: 0.75rem;
   overflow: hidden;
 }
 
-@media (min-width: $desktop) {
+@media (min-width: 78.125rem) {
   .card-author {
     gap: 0.1875rem;
     padding: 1.25rem 0.9375rem;
@@ -89,7 +89,7 @@
 
   .author-tags {
     padding: 0.9375rem 0 1.25rem;
-    border-bottom: 0.0625rem solid $border-card-light;
+    border-bottom: 0.0625rem solid var(--border-card-light);
   }
 
   .author-footer {

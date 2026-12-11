@@ -1,197 +1,365 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>360 — Actualités, sciences, culture et société</title>
-  <meta name="description" content="360 est un média indépendant dédié aux actualités, aux sciences, à la santé, à l’économie et aux technologies en articles, vidéos et audio." />
+    <title>360 — Actualités, sciences, culture et société</title>
+    <meta
+      name="description"
+      content="360 est un média indépendant dédié aux actualités, aux sciences, à la santé, à l’économie et aux technologies en articles, vidéos et audio."
+    />
 
-  <meta property="og:title" content="360 — Actualités, sciences, culture et société" />
-  <meta property="og:description" content="360 est un média indépendant dédié aux actualités, aux sciences, à la santé, à l’économie et aux technologies en articles, vidéos et audio." />
-  <meta property="og:image" content="images/og-360.webp" />
+    <meta
+      property="og:title"
+      content="360 — Actualités, sciences, culture et société"
+    />
+    <meta
+      property="og:description"
+      content="360 est un média indépendant dédié aux actualités, aux sciences, à la santé, à l’économie et aux technologies en articles, vidéos et audio."
+    />
+    <meta property="og:image" content="images/og-360.webp" />
 
-  <link rel="icon" type="image/svg+xml" href="icons/favicon.svg" />
-  <link rel="stylesheet" href="scss/main.scss" />
+    <link rel="icon" type="image/svg+xml" href="icons/favicon.svg" />
+    <link rel="stylesheet" href="scss/main.scss" />
 
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
-  <script src="js/main.js" type="module"></script>
-</head>
-<body class="page-home">
-  <include src="components/header.html"></include>
+    <script
+      src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"
+      defer
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"
+      defer
+    ></script>
+    <script src="js/main.js" type="module"></script>
+  </head>
+  <body class="page-home">
+    <include src="components/header.html"></include>
 
-  <main class="page-wrapper">
-    <h1 class="sr-only">360 — Actualités, sciences, culture et société</h1>
+    <main class="page-wrapper">
+      <h1 class="sr-only">360 — Actualités, sciences, culture et société</h1>
 
-    <section id="a-la-une" class="home-section">
-      <div class="section-header">
-        <h2 class="h2-section-bold">À la une</h2>
-      </div>
+      <section id="a-la-une" class="home-section">
+        <div class="section-header">
+          <h2 class="h2-section-bold">À la une</h2>
+        </div>
 
-      <div class="featured-grid">
-        <article class="card-article" data-category="technologies" data-format="article">
-          <a class="card-link" href="page-article.html">
-            <div class="card-media">
-              <img src="images/article-algorithmes.webp" alt="Silhouette face à un mur lumineux évoquant les algorithmes" width="800" height="219" />
-            </div>
-            <div class="card-content">
-              <p class="badge-card-upper">Technologies / article textuel</p>
-              <h3 class="h3-card-medium">Comprendre l’impact des algorithmes sur notre quotidien</h3>
-              <p class="text-card-small">Les algorithmes façonnent discrètement notre vie, des recommandations sur les réseaux sociaux aux trajets optimisés par les applications de navigation...</p>
-              <p class="meta-author-regular">14 avril 2026 · Antoine Dubois</p>
-            </div>
-          </a>
-        </article>
+        <div class="featured-grid">
+          <article
+            class="card-article"
+            data-category="technologies"
+            data-format="article"
+          >
+            <a class="card-link" href="page-article.html">
+              <div class="card-media">
+                <img
+                  src="images/article-algorithmes.webp"
+                  alt="Silhouette face à un mur lumineux évoquant les algorithmes"
+                  width="800"
+                  height="219"
+                />
+              </div>
+              <div class="card-content">
+                <p class="badge-card-upper">Technologies / article textuel</p>
+                <h3 class="h3-card-medium">
+                  Comprendre l’impact des algorithmes sur notre quotidien
+                </h3>
+                <p class="text-card-small">
+                  Les algorithmes façonnent discrètement notre vie, des
+                  recommandations sur les réseaux sociaux aux trajets optimisés
+                  par les applications de navigation...
+                </p>
+                <p class="meta-author-regular">
+                  14 avril 2026 · Antoine Dubois
+                </p>
+              </div>
+            </a>
+          </article>
 
-        <div class="secondary-cards">
-          <article class="card-article" data-category="economie" data-format="audio">
+          <div class="secondary-cards">
+            <article
+              class="card-article"
+              data-category="economie"
+              data-format="audio"
+            >
+              <a class="card-link" href="page-article.html">
+                <span class="badge-recommended badge-card-upper"
+                  >Recommandé</span
+                >
+                <div class="card-media">
+                  <img
+                    src="images/article-economie-circulaire.webp"
+                    alt="Forêt lumineuse illustrant l’économie circulaire"
+                    width="248"
+                    height="219"
+                  />
+                  <span class="badge-media-type">
+                    <img
+                      src="icons/icon-audio.svg"
+                      alt="Audio"
+                      width="20"
+                      height="20"
+                    />
+                  </span>
+                </div>
+                <div class="card-content">
+                  <p class="badge-card-upper">Économie / audio</p>
+                  <h3 class="h3-card-medium">
+                    Comprendre les bases de l’économie circulaire
+                  </h3>
+                  <p class="text-card-small">
+                    L’économie circulaire propose un modèle durable où rien ne
+                    se perd, tout se transforme.
+                  </p>
+                  <p class="meta-author-regular">22 mai 2026 · Jules Renard</p>
+                </div>
+              </a>
+            </article>
+
+            <article
+              class="card-article"
+              data-category="sante"
+              data-format="article"
+            >
+              <a class="card-link" href="page-article.html">
+                <div class="card-media">
+                  <img
+                    src="images/article-marche-nature.avif"
+                    alt="Initiative locale en plein air illustrant la marche"
+                    width="248"
+                    height="219"
+                  />
+                </div>
+                <div class="card-content">
+                  <p class="badge-card-upper">Santé / article textuel</p>
+                  <h3 class="h3-card-medium">
+                    Les bienfaits méconnus de la marche en pleine nature
+                  </h3>
+                  <p class="text-card-small">
+                    La marche en pleine nature ne se limite pas à une simple
+                    activité physique.
+                  </p>
+                  <p class="meta-author-regular">3 mars 2026 · Marine Petit</p>
+                </div>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="a-decouvrir" class="home-section section-discover">
+        <div class="section-header">
+          <h2 class="h2-section-bold">À découvrir</h2>
+
+          <button class="btn-filter btn-label-medium" type="button">
+            <img src="icons/icon-filter.svg" alt="" width="16" height="16" />
+            <span>Filtres</span>
+          </button>
+        </div>
+
+        <div class="filter-pills-desktop">
+          <include src="components/filter-pills.html"></include>
+        </div>
+
+        <div class="format-bar-desktop">
+          <include src="components/format-bar.html"></include>
+        </div>
+
+        <div class="pagination">
+          <span class="pagination-counter btn-label-medium">01 / 06</span>
+          <div class="pagination-arrows">
+            <button
+              class="btn-icon btn-prev"
+              type="button"
+              aria-label="Page précédente"
+            >
+              ←
+            </button>
+            <button
+              class="btn-icon btn-next"
+              type="button"
+              aria-label="Page suivante"
+            >
+              →
+            </button>
+          </div>
+        </div>
+
+        <div class="discover-grid">
+          <article
+            class="card-article discover-card"
+            data-category="economie"
+            data-format="article"
+          >
             <a class="card-link" href="page-article.html">
               <span class="badge-recommended badge-card-upper">Recommandé</span>
               <div class="card-media">
-                <img src="images/article-economie-circulaire.webp" alt="Forêt lumineuse illustrant l’économie circulaire" width="248" height="219" />
-                <span class="badge-media-type">
-                  <img src="icons/icon-audio.svg" alt="Audio" width="20" height="20" />
-                </span>
+                <img
+                  src="images/article-inflation.webp"
+                  alt="Panier de courses et flèche ascendante illustrant l’inflation"
+                  width="253"
+                  height="219"
+                  loading="lazy"
+                />
               </div>
               <div class="card-content">
-                <p class="badge-card-upper">Économie / audio</p>
-                <h3 class="h3-card-medium">Comprendre les bases de l’économie circulaire</h3>
-                <p class="text-card-small">L’économie circulaire propose un modèle durable où rien ne se perd, tout se transforme.</p>
-                <p class="meta-author-regular">22 mai 2026 · Jules Renard</p>
+                <p class="badge-card-upper">Économie / article textuel</p>
+                <h3 class="h3-card-medium">
+                  L’impact de l’inflation sur le pouvoir d’achat
+                </h3>
+                <p class="text-card-small">
+                  L’inflation grignote progressivement le budget des ménages.
+                </p>
+                <p class="meta-author-regular">29 mai 2026 · Amélie Dubois</p>
               </div>
             </a>
           </article>
 
-          <article class="card-article" data-category="sante" data-format="article">
+          <article
+            class="card-article discover-card"
+            data-category="economie"
+            data-format="article"
+          >
             <a class="card-link" href="page-article.html">
               <div class="card-media">
-                <img src="images/article-marche-nature.webp" alt="Initiative locale en plein air illustrant la marche" width="248" height="219" />
+                <img
+                  src="images/article-fintechs.webp"
+                  alt="Interface financière illustrant les fintechs"
+                  width="253"
+                  height="219"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-content">
+                <p class="badge-card-upper">Économie / article textuel</p>
+                <h3 class="h3-card-medium">
+                  Les fintechs : comment la technologie révolutionne la finance
+                </h3>
+                <p class="text-card-small">
+                  Quels sont les avantages et les risques de cette
+                  transformation ?
+                </p>
+                <p class="meta-author-regular">19 juin 2026 · Hugo Bernard</p>
+              </div>
+            </a>
+          </article>
+
+          <article
+            class="card-article discover-card"
+            data-category="sante"
+            data-format="article"
+          >
+            <a class="card-link" href="page-article.html">
+              <div class="card-media">
+                <img
+                  src="images/article-sommeil.webp"
+                  alt="Schéma du rythme circadien et du sommeil"
+                  width="253"
+                  height="219"
+                  loading="lazy"
+                />
               </div>
               <div class="card-content">
                 <p class="badge-card-upper">Santé / article textuel</p>
-                <h3 class="h3-card-medium">Les bienfaits méconnus de la marche en pleine nature</h3>
-                <p class="text-card-small">La marche en pleine nature ne se limite pas à une simple activité physique.</p>
-                <p class="meta-author-regular">3 mars 2026 · Marine Petit</p>
+                <h3 class="h3-card-medium">
+                  Comment le sommeil influence notre productivité
+                </h3>
+                <p class="text-card-small">
+                  Découvrez comment optimiser vos nuits pour booster votre
+                  efficacité au quotidien.
+                </p>
+                <p class="meta-author-regular">10 mars 2026 · Nicolas Durand</p>
+              </div>
+            </a>
+          </article>
+
+          <article
+            class="card-article discover-card"
+            data-category="sante"
+            data-format="audio"
+          >
+            <a class="card-link" href="page-article.html">
+              <span class="badge-recommended badge-card-upper">Recommandé</span>
+              <div class="card-media">
+                <img
+                  src="images/article-super-aliments.webp"
+                  alt="Assortiment de fruits, légumes et graines"
+                  width="253"
+                  height="219"
+                  loading="lazy"
+                />
+                <span class="badge-media-type">
+                  <img
+                    src="icons/icon-audio.svg"
+                    alt="Audio"
+                    width="20"
+                    height="20"
+                  />
+                </span>
+              </div>
+              <div class="card-content">
+                <p class="badge-card-upper">Santé / audio</p>
+                <h3 class="h3-card-medium">
+                  Les super-aliments à intégrer dans notre alimentation
+                  quotidienne
+                </h3>
+                <p class="text-card-small">
+                  Certains aliments se distinguent par leur densité
+                  nutritionnelle exceptionnelle.
+                </p>
+                <p class="meta-author-regular">17 mars 2026 · Camille Moreau</p>
+              </div>
+            </a>
+          </article>
+
+          <article
+            class="card-article discover-card"
+            data-category="technologies"
+            data-format="video"
+          >
+            <a class="card-link" href="page-article.html">
+              <span class="badge-recommended badge-card-upper">Recommandé</span>
+              <div class="card-media">
+                <img
+                  src="images/article-cybersecurite.webp"
+                  alt="Ordinateur protégé par un bouclier numérique"
+                  width="253"
+                  height="219"
+                  loading="lazy"
+                />
+                <span class="badge-media-type">
+                  <img
+                    src="icons/icon-play.svg"
+                    alt="Vidéo"
+                    width="20"
+                    height="20"
+                  />
+                </span>
+              </div>
+              <div class="card-content">
+                <p class="badge-card-upper">Technologies / Video</p>
+                <h3 class="h3-card-medium">
+                  La cybersécurité à l’ère du télétravail
+                </h3>
+                <p class="text-card-small">
+                  Depuis la mise en place du télétravail, les entreprises
+                  doivent repenser leur stratégie de cybersécurité.
+                </p>
+                <p class="meta-author-regular">
+                  28 avril 2026 · Maxence Girard
+                </p>
               </div>
             </a>
           </article>
         </div>
-      </div>
-    </section>
 
-    <section id="a-decouvrir" class="home-section section-discover">
-      <div class="section-header">
-        <h2 class="h2-section-bold">À découvrir</h2>
+        <p class="discover-empty text-card-small">
+          Aucun article ne correspond à ces filtres.
+        </p>
+      </section>
+    </main>
 
-        <button class="btn-filter btn-label-medium" type="button">
-          <img src="icons/icon-filter.svg" alt="" width="16" height="16" />
-          <span>Filtres</span>
-        </button>
-      </div>
-
-      <div class="filter-pills-desktop">
-        <include src="components/filter-pills.html"></include>
-      </div>
-
-      <div class="format-bar-desktop">
-        <include src="components/format-bar.html"></include>
-      </div>
-
-      <div class="pagination">
-        <span class="pagination-counter btn-label-medium">01 / 06</span>
-        <div class="pagination-arrows">
-          <button class="btn-icon btn-prev" type="button" aria-label="Page précédente">←</button>
-          <button class="btn-icon btn-next" type="button" aria-label="Page suivante">→</button>
-        </div>
-      </div>
-
-      <div class="discover-grid">
-        <article class="card-article discover-card" data-category="economie" data-format="article">
-          <a class="card-link" href="page-article.html">
-            <span class="badge-recommended badge-card-upper">Recommandé</span>
-            <div class="card-media">
-              <img src="images/article-inflation.webp" alt="Panier de courses et flèche ascendante illustrant l’inflation" width="253" height="219" loading="lazy" />
-            </div>
-            <div class="card-content">
-              <p class="badge-card-upper">Économie / article textuel</p>
-              <h3 class="h3-card-medium">L’impact de l’inflation sur le pouvoir d’achat</h3>
-              <p class="text-card-small">L’inflation grignote progressivement le budget des ménages.</p>
-              <p class="meta-author-regular">29 mai 2026 · Amélie Dubois</p>
-            </div>
-          </a>
-        </article>
-
-        <article class="card-article discover-card" data-category="economie" data-format="article">
-          <a class="card-link" href="page-article.html">
-            <div class="card-media">
-              <img src="images/article-fintechs.webp" alt="Interface financière illustrant les fintechs" width="253" height="219" loading="lazy" />
-            </div>
-            <div class="card-content">
-              <p class="badge-card-upper">Économie / article textuel</p>
-              <h3 class="h3-card-medium">Les fintechs : comment la technologie révolutionne la finance</h3>
-              <p class="text-card-small">Quels sont les avantages et les risques de cette transformation ?</p>
-              <p class="meta-author-regular">19 juin 2026 · Hugo Bernard</p>
-            </div>
-          </a>
-        </article>
-
-        <article class="card-article discover-card" data-category="sante" data-format="article">
-          <a class="card-link" href="page-article.html">
-            <div class="card-media">
-              <img src="images/article-sommeil.webp" alt="Schéma du rythme circadien et du sommeil" width="253" height="219" loading="lazy" />
-            </div>
-            <div class="card-content">
-              <p class="badge-card-upper">Santé / article textuel</p>
-              <h3 class="h3-card-medium">Comment le sommeil influence notre productivité</h3>
-              <p class="text-card-small">Découvrez comment optimiser vos nuits pour booster votre efficacité au quotidien.</p>
-              <p class="meta-author-regular">10 mars 2026 · Nicolas Durand</p>
-            </div>
-          </a>
-        </article>
-
-        <article class="card-article discover-card" data-category="sante" data-format="audio">
-          <a class="card-link" href="page-article.html">
-            <span class="badge-recommended badge-card-upper">Recommandé</span>
-            <div class="card-media">
-              <img src="images/article-super-aliments.webp" alt="Assortiment de fruits, légumes et graines" width="253" height="219" loading="lazy" />
-              <span class="badge-media-type">
-                <img src="icons/icon-audio.svg" alt="Audio" width="20" height="20" />
-              </span>
-            </div>
-            <div class="card-content">
-              <p class="badge-card-upper">Santé / audio</p>
-              <h3 class="h3-card-medium">Les super-aliments à intégrer dans notre alimentation quotidienne</h3>
-              <p class="text-card-small">Certains aliments se distinguent par leur densité nutritionnelle exceptionnelle.</p>
-              <p class="meta-author-regular">17 mars 2026 · Camille Moreau</p>
-            </div>
-          </a>
-        </article>
-
-        <article class="card-article discover-card" data-category="technologies" data-format="video">
-          <a class="card-link" href="page-article.html">
-            <span class="badge-recommended badge-card-upper">Recommandé</span>
-            <div class="card-media">
-              <img src="images/article-cybersecurite.webp" alt="Ordinateur protégé par un bouclier numérique" width="253" height="219" loading="lazy" />
-              <span class="badge-media-type">
-                <img src="icons/icon-play.svg" alt="Vidéo" width="20" height="20" />
-              </span>
-            </div>
-            <div class="card-content">
-              <p class="badge-card-upper">Technologies / Video</p>
-              <h3 class="h3-card-medium">La cybersécurité à l’ère du télétravail</h3>
-              <p class="text-card-small">Depuis la mise en place du télétravail, les entreprises doivent repenser leur stratégie de cybersécurité.</p>
-              <p class="meta-author-regular">28 avril 2026 · Maxence Girard</p>
-            </div>
-          </a>
-        </article>
-      </div>
-
-      <p class="discover-empty text-card-small">Aucun article ne correspond à ces filtres.</p>
-    </section>
-  </main>
-
-  <include src="components/filters-mobile.html"></include>
-  <include src="components/footer.html"></include>
-</body>
+    <include src="components/filters-mobile.html"></include>
+    <include src="components/footer.html"></include>
+  </body>
 </html>
