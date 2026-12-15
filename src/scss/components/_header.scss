@@ -4,6 +4,9 @@
   z-index: 100;
   width: 100%;
   background-color: var(--bg-page-white);
+  background-image: url('../images/background.webp');
+  background-size: 100%;
+  background-repeat: repeat;
 }
 
 .header-bar {
@@ -96,7 +99,7 @@
 @media (min-width: 78.125rem) {
   .header-bar {
     padding: 3.125rem 0 2.5rem;
-    background-color: var(--bg-page-white);
+    background-color: transparent;
   }
 
   .header-nav {

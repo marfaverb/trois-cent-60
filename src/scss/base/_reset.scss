@@ -13,7 +13,9 @@ html {
 
 body {
   background-color: var(--bg-page-white);
-  // TODO: якщо потрібен ефект паперової текстури з Figma (Background Texture), додай фото на фон
+  background-image: url('../images/background.webp');
+  background-size: 100%;
+  background-repeat: repeat;
   color: var(--text-body-dark);
   font-family: var(--font-main);
   overflow-x: clip;
